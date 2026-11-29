@@ -1,0 +1,7 @@
+ℹ [4150/4151] Built LeanMathe.ZetaSwitchTest (12s)
+info: LeanMathe/ZetaSwitchTest.lean:62:0: P_eins_gleich_eins (t : ℝ) : P 1 t = 1
+info: LeanMathe/ZetaSwitchTest.lean:63:0: P_schritt (k : ℕ) (t : ℝ) : P (k + 1) t = P k t + ↑(↑(k + 1) ^ (-(1 / 2))) * cexp (-I * ↑t * ↑(Real.log (↑k + 1)))
+info: LeanMathe/ZetaSwitchTest.lean:64:0: '_private.LeanMathe.ZetaSwitchTest.0.dyadische_leiter_geschlossen' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+Build completed successfully (4151 jobs).
