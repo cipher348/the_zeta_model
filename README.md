@@ -71,8 +71,8 @@ and becomes asymmetric near the sampling boundary.
 
 Selected mathematical structures and consistency properties of this repository have been formally verified using [Lean 4](https://lean-lang.org) and `mathlib`.
 
-* **Switch Ensembles (`lean/LeanMathe/ZetaSwitchTest.lean`)** — Formalizes the partial Dirichlet-sum walk $P_k(t)$ and proves the exact geometric closed-form identity for the dyadic ladder $L_{\mathrm{pred}}(M, \phi)$. ([Verification Log](lean/logs/ZetaSwitchTest.log))
 * **Drift Predictor (`lean/LeanMathe/DriftPredictor.lean`)** — Formalizes the Duffing oscillator dynamics with the fixed model parameters, proves energy non-negativity and damping dissipation, and verifies horizon additivity for the causal predictors (`PERSIST`, `TREND`). ([Verification Log](lean/logs/DriftPredictor.log))
+* **Switch Ensembles (`lean/LeanMathe/ZetaSwitchTest.lean`)** — Formalizes the partial Dirichlet-sum walk $P_k(t)$ and proves the exact geometric closed-form identity for the dyadic ladder $L_{\mathrm{pred}}(M, \phi)$. ([Verification Log](lean/logs/ZetaSwitchTest.log))
 
 See [`lean/README.md`](lean/README.md) for instructions on how to reproduce the formal verification locally.
 
