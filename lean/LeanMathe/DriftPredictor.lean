@@ -97,6 +97,4 @@ theorem trend_horizon_additive (d_t v_t h1 h2 : ℝ) :
 -- Abschluss-Checks für das Logfile
 #check zeta_duffing_energy_nonneg
 #check unforced_duffing_dissipation
-#print axioms zeta_duffing_energy_nonneg
-#print axioms unforced_duffing_dissipation
 #print axioms trend_collapses_to_persist
