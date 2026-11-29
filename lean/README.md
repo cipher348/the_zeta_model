@@ -1,13 +1,14 @@
-# lean_mathe
+# Formal Verification (Lean 4)
 
-## GitHub configuration
+Formalized properties of the switch ensembles and drift predictor models.
 
-To set up your new GitHub repository, follow these steps:
-
-* Under your repository name, click **Settings**.
-* In the **Actions** section of the sidebar, click "General".
-* Check the box **Allow GitHub Actions to create and approve pull requests**.
-* Click the **Pages** section of the settings sidebar.
-* In the **Source** dropdown menu, select "GitHub Actions".
-
-After following the steps above, you can remove this section from the README file.
+## How to verify locally
+1. Install Lean 4 (`elan`)
+2. Fetch precompiled Mathlib cache:
+   ```bash
+   lake exe cache get
+   ```
+3. Build and verify proofs:
+   ```bash
+   lake build
+   ```
